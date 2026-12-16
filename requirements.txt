@@ -1,0 +1,5 @@
+numpy==2.5.5
+scipy==1.18.1
+PySide6-Essentials==6.12.1
+openpyxl==3.1.5
+python-docx==1.2.0

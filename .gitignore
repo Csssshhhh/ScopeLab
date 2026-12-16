@@ -1,0 +1,19 @@
+.venv/
+.gh*
+*.log
+__pycache__/
+*.py[cod]
+build/
+dist/
+*.zip
+*.spec
+.ruff_cache/
+.env*
+local/
+*.user
+# Local planning notes and legacy generated previews
+docs/design.md
+samples.csv
+example/*.png
+example/*.svg
+example/metrics.json
